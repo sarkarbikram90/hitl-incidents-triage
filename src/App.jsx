@@ -619,7 +619,7 @@ export default function App() {
       <div style={{ background: "#0a0a14", borderBottom: "1px solid #1e1e2e", padding: "0 32px", display: "flex", alignItems: "center", height: 56, gap: 24 }}>
         <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
           <div style={{ width: 28, height: 28, background: "#4361ee", borderRadius: 6, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 14 }}>⚡</div>
-          <span style={{ fontWeight: 800, fontSize: 15, letterSpacing: 0.5 }}>RemediateAI</span>
+          <span style={{ fontWeight: 800, fontSize: 15, letterSpacing: 0.5 }}>HITL-Incidents-Triage</span>
           <span style={{ fontSize: 11, color: "#4361ee", background: "#4361ee22", padding: "2px 8px", borderRadius: 20, fontWeight: 700 }}>MVP</span>
         </div>
         <div style={{ flex: 1 }} />
